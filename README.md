@@ -20,7 +20,7 @@ collision checker and the space are written once and work with every planner. Th
 randomness from a caller-provided `rand_core` RNG and does its float math through `libm`: a seeded
 run gives the same path on every platform.
 
-Part of the [planning and search crates](https://sunsided.github.io/planning-and-search/); see also this crate's [overview page](https://sunsided.github.io/planning-and-search/crates/sampling-planning/).
+Part of the [planning and search crates](https://planningandsearch.rs/); see also this crate's [overview page](https://planningandsearch.rs/crates/sampling-planning/).
 
 ## Who this is for
 
